@@ -2,7 +2,11 @@
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ART = os.environ.get("PADILENS_ARTIFACTS", os.path.join(ROOT, "artifacts"))
+_ART_DIR = os.path.join(ROOT, "artifacts")
+# Bila folder artifacts/ tidak ada (mis. berkasnya terunggah ke akar repo), pakai akar repo.
+if not os.path.isfile(os.path.join(_ART_DIR, "meta.json")) and os.path.isfile(os.path.join(ROOT, "meta.json")):
+    _ART_DIR = ROOT
+ART = os.environ.get("PADILENS_ARTIFACTS", _ART_DIR)
 ASSETS = os.path.join(ROOT, "assets")
 
 APP_NAME = "PadiLens"
