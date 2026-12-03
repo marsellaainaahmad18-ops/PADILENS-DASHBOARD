@@ -1,0 +1,217 @@
+[
+ {
+  "nama": "Ambang conformal α=0.05 dari data kalibrasi sama dengan notebook",
+  "lulus": true,
+  "detail": "0.519525"
+ },
+ {
+  "nama": "Ambang conformal α=0.1 dari data kalibrasi sama dengan notebook",
+  "lulus": true,
+  "detail": "0.314415"
+ },
+ {
+  "nama": "Ambang conformal α=0.2 dari data kalibrasi sama dengan notebook",
+  "lulus": true,
+  "detail": "0.115398"
+ },
+ {
+  "nama": "Model terpilih = Macro-F1 nested CV tertinggi",
+  "lulus": true,
+  "detail": "M5 0.9381"
+ },
+ {
+  "nama": "Cakupan & ukuran himpunan uji α=0.05 konsisten",
+  "lulus": true,
+  "detail": "cakupan 0.9259, ukuran 0.9907"
+ },
+ {
+  "nama": "Cakupan & ukuran himpunan uji α=0.1 konsisten",
+  "lulus": true,
+  "detail": "cakupan 0.8657, ukuran 0.8889"
+ },
+ {
+  "nama": "Cakupan & ukuran himpunan uji α=0.2 konsisten",
+  "lulus": true,
+  "detail": "cakupan 0.7130, ukuran 0.7176"
+ },
+ {
+  "nama": "Macro-F1 uji B0 dihitung ulang dari prediksi = tabel",
+  "lulus": true,
+  "detail": "0.4413"
+ },
+ {
+  "nama": "Macro-F1 uji M1 dihitung ulang dari prediksi = tabel",
+  "lulus": true,
+  "detail": "0.8582"
+ },
+ {
+  "nama": "Macro-F1 uji M2 dihitung ulang dari prediksi = tabel",
+  "lulus": true,
+  "detail": "0.9381"
+ },
+ {
+  "nama": "Macro-F1 uji M3 dihitung ulang dari prediksi = tabel",
+  "lulus": true,
+  "detail": "0.9361"
+ },
+ {
+  "nama": "Macro-F1 uji M4 dihitung ulang dari prediksi = tabel",
+  "lulus": true,
+  "detail": "0.9382"
+ },
+ {
+  "nama": "Macro-F1 uji M5 dihitung ulang dari prediksi = tabel",
+  "lulus": true,
+  "detail": "0.9377"
+ },
+ {
+  "nama": "Macro-F1 uji M6 dihitung ulang dari prediksi = tabel",
+  "lulus": true,
+  "detail": "0.8958"
+ },
+ {
+  "nama": "Peluang aplikasi = peluang notebook pada 8 foto asli",
+  "lulus": true,
+  "detail": "selisih maks 1.1e-08"
+ },
+ {
+  "nama": "padilens_model.joblib terbuka (BlockScaler terdaftar)",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Urutan kelas npz = joblib = meta",
+  "lulus": true,
+  "detail": "['Bacterial Leaf Blight', 'Brown Spot', 'Healthy Leaf', 'Tungro Virus']"
+ },
+ {
+  "nama": "predict_proba npz = joblib",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Gambar rusak ditolak dengan pesan jelas (bukan gambar)",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Gambar rusak ditolak dengan pesan jelas (JPEG terpotong)",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Gambar rusak ditolak dengan pesan jelas (berkas kosong)",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Gambar terlalu kecil (16×16) ditolak",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Foto satu warna polos (fitur tak terdefinisi) ditolak, bukan menghasilkan NaN",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Foto tanpa area hijau-kuning (mask < 5%) memakai seluruh citra, peluang berjumlah 1",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Eksplorasi: filter kelas kosong → pesan info, tanpa exception",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Statistika: filter p ≥ 0,05 → pesan info",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Statistika: ganti kelompok fitur & loading PCA",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Evaluasi: ganti metrik, model confusion matrix, normalisasi",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Conformal: ganti α=0.05, konsisten dengan notebook",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Conformal: ganti α=0.2, konsisten dengan notebook",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Deteksi: prediksi contoh foto berjalan",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Deteksi: ganti α dan foto contoh",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Representasi: hitung vektor DINOv3",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Folder artefak kosong: p1_overview menampilkan daftar berkas yang dibutuhkan",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Folder artefak kosong: p3_eksplorasi menampilkan daftar berkas yang dibutuhkan",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Folder artefak kosong: p4_statistika menampilkan daftar berkas yang dibutuhkan",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Folder artefak kosong: p6_evaluasi menampilkan daftar berkas yang dibutuhkan",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Folder artefak kosong: p7_robustness menampilkan daftar berkas yang dibutuhkan",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Folder artefak kosong: p2_deteksi menampilkan daftar berkas yang dibutuhkan",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "model_portable.npz hilang: halaman Deteksi menyebut berkas itu",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "model_portable.npz hilang: halaman analisis tetap jalan",
+  "lulus": true,
+  "detail": ""
+ },
+ {
+  "nama": "Halaman analisis tidak mengimpor torch/timm",
+  "lulus": true,
+  "detail": "puncak RAM 551 MB"
+ },
+ {
+  "nama": "Prediksi memakai memori wajar (< 1,5 GB)",
+  "lulus": true,
+  "detail": "puncak RAM 616 MB; prediksi pertama 3.7 s (termasuk memuat model), berikutnya 0.23 s"
+ }
+]

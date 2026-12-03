@@ -1,0 +1,16 @@
+# PadiLens — dependensi dashboard (diuji dengan Python 3.9)
+# Torch versi CPU (lebih kecil, cocok untuk server tanpa GPU)
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.48,<2
+plotly>=5.20
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+scikit-image>=0.20
+Pillow>=9.4
+torch>=2.1
+timm>=1.0.20          # versi yang sudah mengenal vit_small_patch16_dinov3.lvd1689m
+# Hanya untuk membuka padilens_model.joblib asli dan menjalankan tools/test_suite.py.
+# Versi sebaiknya sama dengan saat model disimpan di notebook (lihat meta.json -> versions.sklearn).
+scikit-learn>=1.3
+joblib>=1.2
