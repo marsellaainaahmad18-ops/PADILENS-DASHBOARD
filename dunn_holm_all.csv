@@ -1,0 +1,409 @@
+feature,class_a,class_b,p_holm
+rgb_R_mean,Bacterial Leaf Blight,Brown Spot,0.5928301622430954
+rgb_R_mean,Bacterial Leaf Blight,Healthy Leaf,3.6361610734333186e-09
+rgb_R_mean,Bacterial Leaf Blight,Tungro Virus,1.9965381300601845e-08
+rgb_R_mean,Brown Spot,Healthy Leaf,1.9965381300601845e-08
+rgb_R_mean,Brown Spot,Tungro Virus,2.1971108702519034e-10
+rgb_R_mean,Healthy Leaf,Tungro Virus,1.090966334191539e-32
+rgb_R_std,Bacterial Leaf Blight,Brown Spot,4.839205868832715e-09
+rgb_R_std,Bacterial Leaf Blight,Healthy Leaf,4.168097748844321e-14
+rgb_R_std,Bacterial Leaf Blight,Tungro Virus,4.6629093689321286e-14
+rgb_R_std,Brown Spot,Healthy Leaf,0.06686599125037997
+rgb_R_std,Brown Spot,Tungro Virus,0.3763925548169531
+rgb_R_std,Healthy Leaf,Tungro Virus,0.3763925548169531
+rgb_R_skew,Bacterial Leaf Blight,Brown Spot,3.877414169418847e-11
+rgb_R_skew,Bacterial Leaf Blight,Healthy Leaf,0.0002203991969525578
+rgb_R_skew,Bacterial Leaf Blight,Tungro Virus,0.00033003560979018526
+rgb_R_skew,Brown Spot,Healthy Leaf,1.0634600750997352e-24
+rgb_R_skew,Brown Spot,Tungro Virus,0.00022345273345739125
+rgb_R_skew,Healthy Leaf,Tungro Virus,9.869632602532568e-14
+rgb_G_mean,Bacterial Leaf Blight,Brown Spot,0.8134302623348904
+rgb_G_mean,Bacterial Leaf Blight,Healthy Leaf,1.3434821287074115e-21
+rgb_G_mean,Bacterial Leaf Blight,Tungro Virus,1.7575359134284795e-06
+rgb_G_mean,Brown Spot,Healthy Leaf,1.3434821287074115e-21
+rgb_G_mean,Brown Spot,Tungro Virus,1.895827913568924e-06
+rgb_G_mean,Healthy Leaf,Tungro Virus,9.259135447686754e-09
+rgb_G_std,Bacterial Leaf Blight,Brown Spot,7.217405903841335e-12
+rgb_G_std,Bacterial Leaf Blight,Healthy Leaf,2.397533992606203e-07
+rgb_G_std,Bacterial Leaf Blight,Tungro Virus,1.754451003512565e-12
+rgb_G_std,Brown Spot,Healthy Leaf,0.8481295024625441
+rgb_G_std,Brown Spot,Tungro Virus,0.8481295024625441
+rgb_G_std,Healthy Leaf,Tungro Virus,0.8481295024625441
+rgb_G_skew,Bacterial Leaf Blight,Brown Spot,6.834420886885482e-25
+rgb_G_skew,Bacterial Leaf Blight,Healthy Leaf,1.212099908803891e-22
+rgb_G_skew,Bacterial Leaf Blight,Tungro Virus,0.12368344921896116
+rgb_G_skew,Brown Spot,Healthy Leaf,0.6932938448102455
+rgb_G_skew,Brown Spot,Tungro Virus,1.0018703424878522e-21
+rgb_G_skew,Healthy Leaf,Tungro Virus,2.0512214023433568e-19
+rgb_B_mean,Bacterial Leaf Blight,Brown Spot,5.240050716542688e-06
+rgb_B_mean,Bacterial Leaf Blight,Healthy Leaf,6.368007129386844e-19
+rgb_B_mean,Bacterial Leaf Blight,Tungro Virus,0.0031585550872523824
+rgb_B_mean,Brown Spot,Healthy Leaf,8.475217846258568e-42
+rgb_B_mean,Brown Spot,Tungro Virus,5.029649080580446e-16
+rgb_B_mean,Healthy Leaf,Tungro Virus,2.5467893581267893e-12
+rgb_B_std,Bacterial Leaf Blight,Brown Spot,3.2556402226144917e-06
+rgb_B_std,Bacterial Leaf Blight,Healthy Leaf,7.51112132170684e-17
+rgb_B_std,Bacterial Leaf Blight,Tungro Virus,0.01677488736163203
+rgb_B_std,Brown Spot,Healthy Leaf,2.1707443064243265e-39
+rgb_B_std,Brown Spot,Tungro Virus,0.006348800318539299
+rgb_B_std,Healthy Leaf,Tungro Virus,7.321896630190092e-30
+rgb_B_skew,Bacterial Leaf Blight,Brown Spot,0.5223425622048263
+rgb_B_skew,Bacterial Leaf Blight,Healthy Leaf,2.7649591974622942e-05
+rgb_B_skew,Bacterial Leaf Blight,Tungro Virus,0.04117353247383328
+rgb_B_skew,Brown Spot,Healthy Leaf,0.00021250278234583915
+rgb_B_skew,Brown Spot,Tungro Virus,0.13267713115262225
+rgb_B_skew,Healthy Leaf,Tungro Virus,0.026438675555988677
+hsv_H_mean,Bacterial Leaf Blight,Brown Spot,0.7480778362766376
+hsv_H_mean,Bacterial Leaf Blight,Healthy Leaf,1.3824839353547794e-44
+hsv_H_mean,Bacterial Leaf Blight,Tungro Virus,6.272861121521869e-07
+hsv_H_mean,Brown Spot,Healthy Leaf,1.6320805925131943e-48
+hsv_H_mean,Brown Spot,Tungro Virus,1.0928011420245655e-06
+hsv_H_mean,Healthy Leaf,Tungro Virus,5.805359727689198e-90
+hsv_H_std,Bacterial Leaf Blight,Brown Spot,4.859625717495257e-09
+hsv_H_std,Bacterial Leaf Blight,Healthy Leaf,1.146715990513195e-08
+hsv_H_std,Bacterial Leaf Blight,Tungro Virus,1.0
+hsv_H_std,Brown Spot,Healthy Leaf,1.0
+hsv_H_std,Brown Spot,Tungro Virus,1.6172103276611005e-12
+hsv_H_std,Healthy Leaf,Tungro Virus,2.2647423685862307e-11
+hsv_H_skew,Bacterial Leaf Blight,Brown Spot,0.5663469369539469
+hsv_H_skew,Bacterial Leaf Blight,Healthy Leaf,1.4176932469622687e-30
+hsv_H_skew,Bacterial Leaf Blight,Tungro Virus,2.7984017643566653e-09
+hsv_H_skew,Brown Spot,Healthy Leaf,9.16958118236386e-35
+hsv_H_skew,Brown Spot,Tungro Virus,2.54783484098325e-08
+hsv_H_skew,Healthy Leaf,Tungro Virus,2.3440112493498226e-74
+hsv_S_mean,Bacterial Leaf Blight,Brown Spot,3.111550393116358e-15
+hsv_S_mean,Bacterial Leaf Blight,Healthy Leaf,0.00649724239755756
+hsv_S_mean,Bacterial Leaf Blight,Tungro Virus,0.1932774515794835
+hsv_S_mean,Brown Spot,Healthy Leaf,7.710058088368078e-26
+hsv_S_mean,Brown Spot,Tungro Virus,3.278489594389892e-24
+hsv_S_mean,Healthy Leaf,Tungro Virus,0.06463697404878002
+hsv_S_std,Bacterial Leaf Blight,Brown Spot,0.5308410051987583
+hsv_S_std,Bacterial Leaf Blight,Healthy Leaf,0.5308410051987583
+hsv_S_std,Bacterial Leaf Blight,Tungro Virus,0.029829029863035643
+hsv_S_std,Brown Spot,Healthy Leaf,0.14402945185160787
+hsv_S_std,Brown Spot,Tungro Virus,0.5308410051987583
+hsv_S_std,Healthy Leaf,Tungro Virus,0.003545737001790361
+hsv_S_skew,Bacterial Leaf Blight,Brown Spot,1.3671731298725344e-13
+hsv_S_skew,Bacterial Leaf Blight,Healthy Leaf,2.5052871770758094e-05
+hsv_S_skew,Bacterial Leaf Blight,Tungro Virus,0.44483400715371235
+hsv_S_skew,Brown Spot,Healthy Leaf,0.021134782314705034
+hsv_S_skew,Brown Spot,Tungro Virus,1.2930501784660626e-19
+hsv_S_skew,Healthy Leaf,Tungro Virus,1.0211828902206372e-07
+hsv_V_mean,Bacterial Leaf Blight,Brown Spot,0.0015983002740287864
+hsv_V_mean,Bacterial Leaf Blight,Healthy Leaf,1.816755281954304e-13
+hsv_V_mean,Bacterial Leaf Blight,Tungro Virus,7.623791574653259e-10
+hsv_V_mean,Brown Spot,Healthy Leaf,2.258748507980356e-05
+hsv_V_mean,Brown Spot,Tungro Virus,0.011323204260936996
+hsv_V_mean,Healthy Leaf,Tungro Virus,0.01843313156462006
+hsv_V_std,Bacterial Leaf Blight,Brown Spot,2.715778331388412e-07
+hsv_V_std,Bacterial Leaf Blight,Healthy Leaf,0.0005513815799809306
+hsv_V_std,Bacterial Leaf Blight,Tungro Virus,2.7170577975746044e-17
+hsv_V_std,Brown Spot,Healthy Leaf,0.20913675362777717
+hsv_V_std,Brown Spot,Tungro Virus,0.007212532547833403
+hsv_V_std,Healthy Leaf,Tungro Virus,0.0003169451600656978
+hsv_V_skew,Bacterial Leaf Blight,Brown Spot,7.369478494990092e-23
+hsv_V_skew,Bacterial Leaf Blight,Healthy Leaf,2.8610612681772875e-24
+hsv_V_skew,Bacterial Leaf Blight,Tungro Virus,0.23550096438874193
+hsv_V_skew,Brown Spot,Healthy Leaf,0.23550096438874193
+hsv_V_skew,Brown Spot,Tungro Virus,5.779146460232895e-21
+hsv_V_skew,Healthy Leaf,Tungro Virus,3.3598846606430168e-22
+lab_L_mean,Bacterial Leaf Blight,Brown Spot,0.7331220933693623
+lab_L_mean,Bacterial Leaf Blight,Healthy Leaf,2.3782676418024067e-12
+lab_L_mean,Bacterial Leaf Blight,Tungro Virus,2.0264087314851014e-07
+lab_L_mean,Brown Spot,Healthy Leaf,5.713292400372566e-12
+lab_L_mean,Brown Spot,Tungro Virus,4.4682123368056784e-07
+lab_L_mean,Healthy Leaf,Tungro Virus,0.008229009928200052
+lab_L_std,Bacterial Leaf Blight,Brown Spot,4.7271531052945234e-07
+lab_L_std,Bacterial Leaf Blight,Healthy Leaf,4.7271531052945234e-07
+lab_L_std,Bacterial Leaf Blight,Tungro Virus,2.560104848785818e-11
+lab_L_std,Brown Spot,Healthy Leaf,1.0
+lab_L_std,Brown Spot,Tungro Virus,0.6603254843553052
+lab_L_std,Healthy Leaf,Tungro Virus,1.0
+lab_L_skew,Bacterial Leaf Blight,Brown Spot,1.5470498276245633e-24
+lab_L_skew,Bacterial Leaf Blight,Healthy Leaf,7.479696351496204e-12
+lab_L_skew,Bacterial Leaf Blight,Tungro Virus,0.023941494604878984
+lab_L_skew,Brown Spot,Healthy Leaf,0.023941494604878984
+lab_L_skew,Brown Spot,Tungro Virus,5.191186330354527e-19
+lab_L_skew,Healthy Leaf,Tungro Virus,1.3945127401780395e-07
+lab_a_mean,Bacterial Leaf Blight,Brown Spot,0.3751386451134793
+lab_a_mean,Bacterial Leaf Blight,Healthy Leaf,4.718115455984142e-37
+lab_a_mean,Bacterial Leaf Blight,Tungro Virus,1.7446894910856847e-05
+lab_a_mean,Brown Spot,Healthy Leaf,2.770854387454078e-34
+lab_a_mean,Brown Spot,Tungro Virus,7.07958869366426e-08
+lab_a_mean,Healthy Leaf,Tungro Virus,1.0696796158581479e-72
+lab_a_std,Bacterial Leaf Blight,Brown Spot,2.1545501094620533e-41
+lab_a_std,Bacterial Leaf Blight,Healthy Leaf,0.0008647693952875872
+lab_a_std,Bacterial Leaf Blight,Tungro Virus,0.6642918866718566
+lab_a_std,Brown Spot,Healthy Leaf,8.584693648257622e-19
+lab_a_std,Brown Spot,Tungro Virus,5.860677987388602e-48
+lab_a_std,Healthy Leaf,Tungro Virus,0.0008647693952875872
+lab_a_skew,Bacterial Leaf Blight,Brown Spot,0.001984216382152703
+lab_a_skew,Bacterial Leaf Blight,Healthy Leaf,0.9689626662498072
+lab_a_skew,Bacterial Leaf Blight,Tungro Virus,0.0017725035837402607
+lab_a_skew,Brown Spot,Healthy Leaf,0.002919194286342353
+lab_a_skew,Brown Spot,Tungro Virus,2.303658145171844e-13
+lab_a_skew,Healthy Leaf,Tungro Virus,0.002919194286342353
+lab_b_mean,Bacterial Leaf Blight,Brown Spot,8.994716261383669e-12
+lab_b_mean,Bacterial Leaf Blight,Healthy Leaf,3.723650650317572e-12
+lab_b_mean,Bacterial Leaf Blight,Tungro Virus,0.48939734715095196
+lab_b_mean,Brown Spot,Healthy Leaf,1.8475458406719396e-42
+lab_b_mean,Brown Spot,Tungro Virus,8.684524490243633e-12
+lab_b_mean,Healthy Leaf,Tungro Virus,1.7137638573200316e-16
+lab_b_std,Bacterial Leaf Blight,Brown Spot,1.725640873170856e-23
+lab_b_std,Bacterial Leaf Blight,Healthy Leaf,0.0022631767251911545
+lab_b_std,Bacterial Leaf Blight,Tungro Virus,1.4780807252918455e-46
+lab_b_std,Brown Spot,Healthy Leaf,1.205863818899273e-35
+lab_b_std,Brown Spot,Tungro Virus,0.00043572906388985206
+lab_b_std,Healthy Leaf,Tungro Virus,6.83044962046278e-62
+lab_b_skew,Bacterial Leaf Blight,Brown Spot,1.821214317170304e-24
+lab_b_skew,Bacterial Leaf Blight,Healthy Leaf,0.29664152101958274
+lab_b_skew,Bacterial Leaf Blight,Tungro Virus,3.678758350453279e-05
+lab_b_skew,Brown Spot,Healthy Leaf,2.53062991326141e-17
+lab_b_skew,Brown Spot,Tungro Virus,1.5842012200288331e-56
+lab_b_skew,Healthy Leaf,Tungro Virus,9.804004759771991e-07
+prop_green,Bacterial Leaf Blight,Brown Spot,0.1891237046430101
+prop_green,Bacterial Leaf Blight,Healthy Leaf,1.5259523608658834e-31
+prop_green,Bacterial Leaf Blight,Tungro Virus,1.1336282563909845e-07
+prop_green,Brown Spot,Healthy Leaf,9.600356046372085e-40
+prop_green,Brown Spot,Tungro Virus,4.753141222824222e-05
+prop_green,Healthy Leaf,Tungro Virus,1.9013232720684756e-71
+prop_yellow,Bacterial Leaf Blight,Brown Spot,0.16303679511323055
+prop_yellow,Bacterial Leaf Blight,Healthy Leaf,1.6824780687034657e-47
+prop_yellow,Bacterial Leaf Blight,Tungro Virus,0.07496524954940582
+prop_yellow,Brown Spot,Healthy Leaf,1.018043967010899e-41
+prop_yellow,Brown Spot,Tungro Virus,0.0006410407336531179
+prop_yellow,Healthy Leaf,Tungro Virus,1.947801069030379e-70
+prop_brown,Bacterial Leaf Blight,Brown Spot,1.3061908653220444e-09
+prop_brown,Bacterial Leaf Blight,Healthy Leaf,2.2403545551993998e-27
+prop_brown,Bacterial Leaf Blight,Tungro Virus,1.2460660787524397e-06
+prop_brown,Brown Spot,Healthy Leaf,1.5578581171406916e-64
+prop_brown,Brown Spot,Tungro Virus,0.0736333428186725
+prop_brown,Healthy Leaf,Tungro Virus,4.74395161662505e-61
+glcm_contrast_d1,Bacterial Leaf Blight,Brown Spot,1.8667314674317799e-06
+glcm_contrast_d1,Bacterial Leaf Blight,Healthy Leaf,1.3287858058717196e-34
+glcm_contrast_d1,Bacterial Leaf Blight,Tungro Virus,0.028955454570793564
+glcm_contrast_d1,Brown Spot,Healthy Leaf,3.630329829042674e-66
+glcm_contrast_d1,Brown Spot,Tungro Virus,3.668236014292536e-14
+glcm_contrast_d1,Healthy Leaf,Tungro Virus,5.028594461883301e-30
+glcm_contrast_d3,Bacterial Leaf Blight,Brown Spot,1.0196048247972474e-10
+glcm_contrast_d3,Bacterial Leaf Blight,Healthy Leaf,4.648300684323844e-31
+glcm_contrast_d3,Bacterial Leaf Blight,Tungro Virus,0.0728666991685114
+glcm_contrast_d3,Brown Spot,Healthy Leaf,7.281309771542205e-73
+glcm_contrast_d3,Brown Spot,Tungro Virus,1.5639277236930308e-19
+glcm_contrast_d3,Healthy Leaf,Tungro Virus,3.4750951083095118e-28
+glcm_dissimilarity_d1,Bacterial Leaf Blight,Brown Spot,9.054054169310798e-06
+glcm_dissimilarity_d1,Bacterial Leaf Blight,Healthy Leaf,1.2159697215441672e-38
+glcm_dissimilarity_d1,Bacterial Leaf Blight,Tungro Virus,0.00036761340462174104
+glcm_dissimilarity_d1,Brown Spot,Healthy Leaf,1.523744961889289e-69
+glcm_dissimilarity_d1,Brown Spot,Tungro Virus,4.776873314487901e-18
+glcm_dissimilarity_d1,Healthy Leaf,Tungro Virus,1.2579303630884644e-27
+glcm_dissimilarity_d3,Bacterial Leaf Blight,Brown Spot,3.7880209632216534e-11
+glcm_dissimilarity_d3,Bacterial Leaf Blight,Healthy Leaf,1.077748145731426e-32
+glcm_dissimilarity_d3,Bacterial Leaf Blight,Tungro Virus,0.0037311301479652516
+glcm_dissimilarity_d3,Brown Spot,Healthy Leaf,1.5490999947503275e-76
+glcm_dissimilarity_d3,Brown Spot,Tungro Virus,4.972427304157917e-25
+glcm_dissimilarity_d3,Healthy Leaf,Tungro Virus,4.972427304157917e-25
+glcm_homogeneity_d1,Bacterial Leaf Blight,Brown Spot,1.9417551864442298e-05
+glcm_homogeneity_d1,Bacterial Leaf Blight,Healthy Leaf,1.5060645253396548e-39
+glcm_homogeneity_d1,Bacterial Leaf Blight,Tungro Virus,2.924572331897746e-06
+glcm_homogeneity_d1,Brown Spot,Healthy Leaf,1.6013815855501153e-68
+glcm_homogeneity_d1,Brown Spot,Tungro Virus,6.738408234332663e-22
+glcm_homogeneity_d1,Healthy Leaf,Tungro Virus,4.621563529624048e-23
+glcm_homogeneity_d3,Bacterial Leaf Blight,Brown Spot,7.359794689844198e-11
+glcm_homogeneity_d3,Bacterial Leaf Blight,Healthy Leaf,1.3197665909530045e-30
+glcm_homogeneity_d3,Bacterial Leaf Blight,Tungro Virus,1.469273884870327e-05
+glcm_homogeneity_d3,Brown Spot,Healthy Leaf,2.3756228080538107e-72
+glcm_homogeneity_d3,Brown Spot,Tungro Virus,1.230844721416999e-31
+glcm_homogeneity_d3,Healthy Leaf,Tungro Virus,1.3860260625931042e-17
+glcm_energy_d1,Bacterial Leaf Blight,Brown Spot,0.0004338772849649647
+glcm_energy_d1,Bacterial Leaf Blight,Healthy Leaf,1.7050336772828676e-30
+glcm_energy_d1,Bacterial Leaf Blight,Tungro Virus,2.5381339052075716e-07
+glcm_energy_d1,Brown Spot,Healthy Leaf,2.5873094444464742e-51
+glcm_energy_d1,Brown Spot,Tungro Virus,2.759569389350396e-20
+glcm_energy_d1,Healthy Leaf,Tungro Virus,2.1905232212336284e-14
+glcm_energy_d3,Bacterial Leaf Blight,Brown Spot,7.525809963683619e-07
+glcm_energy_d3,Bacterial Leaf Blight,Healthy Leaf,1.0226058870232233e-21
+glcm_energy_d3,Bacterial Leaf Blight,Tungro Virus,3.0103362489262174e-06
+glcm_energy_d3,Brown Spot,Healthy Leaf,3.683241286837526e-48
+glcm_energy_d3,Brown Spot,Tungro Virus,5.408467536829424e-25
+glcm_energy_d3,Healthy Leaf,Tungro Virus,1.0497371986529654e-09
+glcm_correlation_d1,Bacterial Leaf Blight,Brown Spot,1.403258440835576e-13
+glcm_correlation_d1,Bacterial Leaf Blight,Healthy Leaf,1.5651888876714812e-17
+glcm_correlation_d1,Bacterial Leaf Blight,Tungro Virus,0.965873255026906
+glcm_correlation_d1,Brown Spot,Healthy Leaf,4.135466961153295e-56
+glcm_correlation_d1,Brown Spot,Tungro Virus,3.581120150779012e-16
+glcm_correlation_d1,Healthy Leaf,Tungro Virus,9.401880763751448e-21
+glcm_correlation_d3,Bacterial Leaf Blight,Brown Spot,6.3109566998077436e-24
+glcm_correlation_d3,Bacterial Leaf Blight,Healthy Leaf,4.385884990039661e-15
+glcm_correlation_d3,Bacterial Leaf Blight,Tungro Virus,0.6489327115288315
+glcm_correlation_d3,Brown Spot,Healthy Leaf,3.3645871911197793e-69
+glcm_correlation_d3,Brown Spot,Tungro Virus,5.834979476644689e-27
+glcm_correlation_d3,Healthy Leaf,Tungro Virus,3.448719453376452e-19
+lbp8_00,Bacterial Leaf Blight,Brown Spot,0.0002036380257685103
+lbp8_00,Bacterial Leaf Blight,Healthy Leaf,2.7489972406496275e-25
+lbp8_00,Bacterial Leaf Blight,Tungro Virus,0.05410607179185025
+lbp8_00,Brown Spot,Healthy Leaf,5.4990385351753534e-12
+lbp8_00,Brown Spot,Tungro Virus,0.05410607179185025
+lbp8_00,Healthy Leaf,Tungro Virus,7.733760032534352e-21
+lbp8_01,Bacterial Leaf Blight,Brown Spot,1.0145386143296007e-05
+lbp8_01,Bacterial Leaf Blight,Healthy Leaf,1.1190654068338578e-21
+lbp8_01,Bacterial Leaf Blight,Tungro Virus,0.008222197968827932
+lbp8_01,Brown Spot,Healthy Leaf,6.944107444834035e-08
+lbp8_01,Brown Spot,Tungro Virus,0.027724659809522368
+lbp8_01,Healthy Leaf,Tungro Virus,7.431474082172088e-15
+lbp8_02,Bacterial Leaf Blight,Brown Spot,1.8302475204118792e-07
+lbp8_02,Bacterial Leaf Blight,Healthy Leaf,3.9631354924309163e-35
+lbp8_02,Bacterial Leaf Blight,Tungro Virus,2.8983903906192897e-10
+lbp8_02,Brown Spot,Healthy Leaf,2.817668927683864e-14
+lbp8_02,Brown Spot,Tungro Virus,0.45423500277169926
+lbp8_02,Healthy Leaf,Tungro Virus,7.880921427032019e-14
+lbp8_03,Bacterial Leaf Blight,Brown Spot,0.09257464314041586
+lbp8_03,Bacterial Leaf Blight,Healthy Leaf,3.4086911902776607e-19
+lbp8_03,Bacterial Leaf Blight,Tungro Virus,1.0666142309186432e-13
+lbp8_03,Brown Spot,Healthy Leaf,3.182201454823101e-14
+lbp8_03,Brown Spot,Tungro Virus,5.916501080205042e-09
+lbp8_03,Healthy Leaf,Tungro Virus,0.006786394810848703
+lbp8_04,Bacterial Leaf Blight,Brown Spot,1.2013711103176338e-26
+lbp8_04,Bacterial Leaf Blight,Healthy Leaf,7.214833266163183e-18
+lbp8_04,Bacterial Leaf Blight,Tungro Virus,0.005221639489362379
+lbp8_04,Brown Spot,Healthy Leaf,0.2417478627254187
+lbp8_04,Brown Spot,Tungro Virus,1.6913696500781498e-18
+lbp8_04,Healthy Leaf,Tungro Virus,3.641560236724814e-11
+lbp8_05,Bacterial Leaf Blight,Brown Spot,0.38451292204404397
+lbp8_05,Bacterial Leaf Blight,Healthy Leaf,2.0333418979175118e-17
+lbp8_05,Bacterial Leaf Blight,Tungro Virus,0.4224584298979186
+lbp8_05,Brown Spot,Healthy Leaf,4.096865819044526e-23
+lbp8_05,Brown Spot,Tungro Virus,0.06790210468535657
+lbp8_05,Healthy Leaf,Tungro Virus,1.7174707682146402e-17
+lbp8_06,Bacterial Leaf Blight,Brown Spot,5.592527301724472e-11
+lbp8_06,Bacterial Leaf Blight,Healthy Leaf,0.9539380654941076
+lbp8_06,Bacterial Leaf Blight,Tungro Virus,2.805020429545487e-05
+lbp8_06,Brown Spot,Healthy Leaf,6.119469829214762e-10
+lbp8_06,Brown Spot,Tungro Virus,0.006637382574571247
+lbp8_06,Healthy Leaf,Tungro Virus,7.137740724147358e-05
+lbp8_07,Bacterial Leaf Blight,Brown Spot,2.015604059454051e-09
+lbp8_07,Bacterial Leaf Blight,Healthy Leaf,7.963394402574404e-17
+lbp8_07,Bacterial Leaf Blight,Tungro Virus,0.00991416323591408
+lbp8_07,Brown Spot,Healthy Leaf,0.0067915943995833
+lbp8_07,Brown Spot,Tungro Virus,6.418146702850556e-05
+lbp8_07,Healthy Leaf,Tungro Virus,2.10631659685174e-11
+lbp8_08,Bacterial Leaf Blight,Brown Spot,1.2242350490217276e-08
+lbp8_08,Bacterial Leaf Blight,Healthy Leaf,1.177691831128839e-05
+lbp8_08,Bacterial Leaf Blight,Tungro Virus,1.4176687254948006e-06
+lbp8_08,Brown Spot,Healthy Leaf,1.1527653810610983e-23
+lbp8_08,Brown Spot,Tungro Virus,2.312679956715173e-31
+lbp8_08,Healthy Leaf,Tungro Virus,0.7824661869346727
+lbp8_09,Bacterial Leaf Blight,Brown Spot,2.6659015403723536e-11
+lbp8_09,Bacterial Leaf Blight,Healthy Leaf,1.0934012551314619e-21
+lbp8_09,Bacterial Leaf Blight,Tungro Virus,0.008482101261292783
+lbp8_09,Brown Spot,Healthy Leaf,0.0007322895797785545
+lbp8_09,Brown Spot,Tungro Virus,2.6777884828582345e-06
+lbp8_09,Healthy Leaf,Tungro Virus,1.1973388145479851e-15
+lbp16_00,Bacterial Leaf Blight,Brown Spot,3.627714390039418e-07
+lbp16_00,Bacterial Leaf Blight,Healthy Leaf,4.817756917676378e-19
+lbp16_00,Bacterial Leaf Blight,Tungro Virus,0.15535347140458727
+lbp16_00,Brown Spot,Healthy Leaf,2.958186450169192e-05
+lbp16_00,Brown Spot,Tungro Virus,2.287858203505798e-05
+lbp16_00,Healthy Leaf,Tungro Virus,3.1717617630049296e-17
+lbp16_01,Bacterial Leaf Blight,Brown Spot,0.0006536965297392652
+lbp16_01,Bacterial Leaf Blight,Healthy Leaf,2.9791295387181297e-24
+lbp16_01,Bacterial Leaf Blight,Tungro Virus,0.09771073693566575
+lbp16_01,Brown Spot,Healthy Leaf,4.227113649605405e-12
+lbp16_01,Brown Spot,Tungro Virus,0.032765597999817
+lbp16_01,Healthy Leaf,Tungro Virus,1.0148343785609896e-21
+lbp16_02,Bacterial Leaf Blight,Brown Spot,0.0278483460142628
+lbp16_02,Bacterial Leaf Blight,Healthy Leaf,0.16459735331910977
+lbp16_02,Bacterial Leaf Blight,Tungro Virus,1.0
+lbp16_02,Brown Spot,Healthy Leaf,1.0
+lbp16_02,Brown Spot,Tungro Virus,0.010553347052148795
+lbp16_02,Healthy Leaf,Tungro Virus,0.13102753450973353
+lbp16_03,Bacterial Leaf Blight,Brown Spot,0.006951463034592223
+lbp16_03,Bacterial Leaf Blight,Healthy Leaf,2.399449325414978e-14
+lbp16_03,Bacterial Leaf Blight,Tungro Virus,1.4150943482624036e-08
+lbp16_03,Brown Spot,Healthy Leaf,1.3676351151258105e-07
+lbp16_03,Brown Spot,Tungro Virus,0.005071750147542105
+lbp16_03,Healthy Leaf,Tungro Virus,0.005071750147542105
+lbp16_04,Bacterial Leaf Blight,Brown Spot,0.46013535820393314
+lbp16_04,Bacterial Leaf Blight,Healthy Leaf,1.6241837682309734e-14
+lbp16_04,Bacterial Leaf Blight,Tungro Virus,1.6241837682309734e-14
+lbp16_04,Brown Spot,Healthy Leaf,5.342306673898731e-13
+lbp16_04,Brown Spot,Tungro Virus,6.122696556521233e-13
+lbp16_04,Healthy Leaf,Tungro Virus,0.3846822459821031
+lbp16_05,Bacterial Leaf Blight,Brown Spot,0.11107517306338717
+lbp16_05,Bacterial Leaf Blight,Healthy Leaf,0.0004121564702204762
+lbp16_05,Bacterial Leaf Blight,Tungro Virus,1.885065972188239e-10
+lbp16_05,Brown Spot,Healthy Leaf,0.0843767588724903
+lbp16_05,Brown Spot,Tungro Virus,1.0340731589211157e-05
+lbp16_05,Healthy Leaf,Tungro Virus,0.11107517306338717
+lbp16_06,Bacterial Leaf Blight,Brown Spot,1.0
+lbp16_06,Bacterial Leaf Blight,Healthy Leaf,1.0
+lbp16_06,Bacterial Leaf Blight,Tungro Virus,2.114502102770257e-06
+lbp16_06,Brown Spot,Healthy Leaf,1.0
+lbp16_06,Brown Spot,Tungro Virus,1.6785612041291962e-05
+lbp16_06,Healthy Leaf,Tungro Virus,3.9371673559205365e-05
+lbp16_07,Bacterial Leaf Blight,Brown Spot,0.0001489359919064007
+lbp16_07,Bacterial Leaf Blight,Healthy Leaf,2.8046026489380685e-23
+lbp16_07,Bacterial Leaf Blight,Tungro Virus,0.04864086340788942
+lbp16_07,Brown Spot,Healthy Leaf,2.1001420844339391e-10
+lbp16_07,Brown Spot,Tungro Virus,0.04864086340788942
+lbp16_07,Healthy Leaf,Tungro Virus,1.7596577596955972e-18
+lbp16_08,Bacterial Leaf Blight,Brown Spot,6.8332766597281135e-18
+lbp16_08,Bacterial Leaf Blight,Healthy Leaf,7.606695041924774e-54
+lbp16_08,Bacterial Leaf Blight,Tungro Virus,3.9666245943030596e-17
+lbp16_08,Brown Spot,Healthy Leaf,2.166505204222109e-14
+lbp16_08,Brown Spot,Tungro Virus,0.35259175511658714
+lbp16_08,Healthy Leaf,Tungro Virus,6.053994159660868e-19
+lbp16_09,Bacterial Leaf Blight,Brown Spot,0.04840640922937137
+lbp16_09,Bacterial Leaf Blight,Healthy Leaf,1.1391948032209599e-35
+lbp16_09,Bacterial Leaf Blight,Tungro Virus,0.012343437264448
+lbp16_09,Brown Spot,Healthy Leaf,1.337237532092152e-26
+lbp16_09,Brown Spot,Tungro Virus,0.6459871859299591
+lbp16_09,Healthy Leaf,Tungro Virus,6.400107440744162e-28
+lbp16_10,Bacterial Leaf Blight,Brown Spot,0.1423649117149778
+lbp16_10,Bacterial Leaf Blight,Healthy Leaf,0.04007741075053288
+lbp16_10,Bacterial Leaf Blight,Tungro Virus,8.492691365453025e-06
+lbp16_10,Brown Spot,Healthy Leaf,0.3978396464221218
+lbp16_10,Brown Spot,Tungro Virus,2.451105436775084e-11
+lbp16_10,Healthy Leaf,Tungro Virus,7.927779812899037e-12
+lbp16_11,Bacterial Leaf Blight,Brown Spot,0.005276324881564913
+lbp16_11,Bacterial Leaf Blight,Healthy Leaf,0.3577277176308652
+lbp16_11,Bacterial Leaf Blight,Tungro Virus,8.19339704610145e-09
+lbp16_11,Brown Spot,Healthy Leaf,0.0005200679639267225
+lbp16_11,Brown Spot,Tungro Virus,5.91386845695882e-21
+lbp16_11,Healthy Leaf,Tungro Virus,1.8309688504815217e-05
+lbp16_12,Bacterial Leaf Blight,Brown Spot,0.0019014960167675773
+lbp16_12,Bacterial Leaf Blight,Healthy Leaf,5.4445036188089185e-06
+lbp16_12,Bacterial Leaf Blight,Tungro Virus,2.960883885672075e-10
+lbp16_12,Brown Spot,Healthy Leaf,7.35481677814261e-15
+lbp16_12,Brown Spot,Tungro Virus,1.368250061986517e-24
+lbp16_12,Healthy Leaf,Tungro Virus,0.40891084592385385
+lbp16_13,Bacterial Leaf Blight,Brown Spot,0.0713935635001337
+lbp16_13,Bacterial Leaf Blight,Healthy Leaf,0.00019506556949284423
+lbp16_13,Bacterial Leaf Blight,Tungro Virus,0.00010538726681951325
+lbp16_13,Brown Spot,Healthy Leaf,7.03338818536007e-09
+lbp16_13,Brown Spot,Tungro Virus,1.423151856600182e-10
+lbp16_13,Healthy Leaf,Tungro Virus,0.6429673756063199
+lbp16_14,Bacterial Leaf Blight,Brown Spot,0.9349671035753928
+lbp16_14,Bacterial Leaf Blight,Healthy Leaf,0.053866840975946725
+lbp16_14,Bacterial Leaf Blight,Tungro Virus,0.20400203998549096
+lbp16_14,Brown Spot,Healthy Leaf,0.04318560377692716
+lbp16_14,Brown Spot,Tungro Virus,0.19197271258682935
+lbp16_14,Healthy Leaf,Tungro Virus,0.5502436095186576
+lbp16_15,Bacterial Leaf Blight,Brown Spot,0.008412849802416144
+lbp16_15,Bacterial Leaf Blight,Healthy Leaf,5.994941304291932e-31
+lbp16_15,Bacterial Leaf Blight,Tungro Virus,0.04259482172374064
+lbp16_15,Brown Spot,Healthy Leaf,1.3485038670398628e-19
+lbp16_15,Brown Spot,Tungro Virus,0.3455015317918566
+lbp16_15,Healthy Leaf,Tungro Virus,8.30289116957786e-26
+lbp16_16,Bacterial Leaf Blight,Brown Spot,1.9678339382811516e-08
+lbp16_16,Bacterial Leaf Blight,Healthy Leaf,1.076433705106223e-09
+lbp16_16,Bacterial Leaf Blight,Tungro Virus,0.6176204690556264
+lbp16_16,Brown Spot,Healthy Leaf,0.5649750465418673
+lbp16_16,Brown Spot,Tungro Virus,1.1616311596590561e-08
+lbp16_16,Healthy Leaf,Tungro Virus,6.048764063897431e-10
+lbp16_17,Bacterial Leaf Blight,Brown Spot,1.7237875497029805e-09
+lbp16_17,Bacterial Leaf Blight,Healthy Leaf,2.3497393701567175e-30
+lbp16_17,Bacterial Leaf Blight,Tungro Virus,0.0009747896008188883
+lbp16_17,Brown Spot,Healthy Leaf,4.533832867312101e-09
+lbp16_17,Brown Spot,Tungro Virus,0.0008189917995212844
+lbp16_17,Healthy Leaf,Tungro Virus,3.778502261799049e-21

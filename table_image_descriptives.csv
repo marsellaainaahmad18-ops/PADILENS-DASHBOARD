@@ -1,0 +1,5 @@
+Class,n,n_resolutions,most_common_resolution,share_most_common,brightness_median,sharpness_median
+Bercak cokelat,347,252,1147x2048,0.072,0.343,110.081
+Daun sehat,252,2,1200x1600,0.627,0.447,683.829
+Hawar daun bakteri,335,166,1170x1560,0.29,0.39,167.187
+Tungro,495,161,1600x1200,0.487,0.472,232.575

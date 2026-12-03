@@ -1,0 +1,9 @@
+kelas,file,original,masked,mask_share
+Bacterial Leaf Blight,287707627_871778014004060_726758636943332730_n.jpg,images/masks/0_orig.jpg,images/masks/0_mask.jpg,0.5655492665816326
+Bacterial Leaf Blight,306374173_668849494858593_3766180290570057808_n.jpg,images/masks/1_orig.jpg,images/masks/1_mask.jpg,0.9895250645438899
+Brown Spot,306636683_1075699563116434_3688220584841276761_n.png,images/masks/335_orig.jpg,images/masks/335_mask.jpg,0.9752931922196796
+Brown Spot,308278744_606334647906871_7109375032890807056_n.jpg,images/masks/336_orig.jpg,images/masks/336_mask.jpg,0.9387157206632653
+Healthy Leaf,IMG20231027082814_01.jpg,images/masks/682_orig.jpg,images/masks/682_mask.jpg,0.9633556547619048
+Healthy Leaf,IMG20231027082943.jpg,images/masks/683_orig.jpg,images/masks/683_mask.jpg,0.9203271152210885
+Tungro Virus,0a854ee6-4eb7-4a97-8c9e-064b78f96d92.jpg,images/masks/934_orig.jpg,images/masks/934_mask.jpg,0.7876607674319728
+Tungro Virus,14fd1f33-d623-4c6e-9ab3-26a95ad4afae.jpg,images/masks/935_orig.jpg,images/masks/935_mask.jpg,0.9588315795068028

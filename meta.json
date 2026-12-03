@@ -1,0 +1,512 @@
+{
+ "terbaik": "M5 Fusion",
+ "terbaik_code": "M5",
+ "kelas": [
+  "Bacterial Leaf Blight",
+  "Brown Spot",
+  "Healthy Leaf",
+  "Tungro Virus"
+ ],
+ "label_id": {
+  "Bacterial Leaf Blight": "Hawar daun bakteri",
+  "Brown Spot": "Bercak cokelat",
+  "Healthy Leaf": "Daun sehat",
+  "Tungro Virus": "Tungro"
+ },
+ "model_id": {
+  "DINOv2": "vit_small_patch14_dinov2.lvd142m",
+  "DINOv3": "vit_small_patch16_dinov3.lvd1689m",
+  "YOLO": "yolo26l-cls.pt"
+ },
+ "nama_fitur_klasik": [
+  "rgb_R_mean",
+  "rgb_R_std",
+  "rgb_R_skew",
+  "rgb_G_mean",
+  "rgb_G_std",
+  "rgb_G_skew",
+  "rgb_B_mean",
+  "rgb_B_std",
+  "rgb_B_skew",
+  "hsv_H_mean",
+  "hsv_H_std",
+  "hsv_H_skew",
+  "hsv_S_mean",
+  "hsv_S_std",
+  "hsv_S_skew",
+  "hsv_V_mean",
+  "hsv_V_std",
+  "hsv_V_skew",
+  "lab_L_mean",
+  "lab_L_std",
+  "lab_L_skew",
+  "lab_a_mean",
+  "lab_a_std",
+  "lab_a_skew",
+  "lab_b_mean",
+  "lab_b_std",
+  "lab_b_skew",
+  "prop_green",
+  "prop_yellow",
+  "prop_brown",
+  "glcm_contrast_d1",
+  "glcm_contrast_d3",
+  "glcm_dissimilarity_d1",
+  "glcm_dissimilarity_d3",
+  "glcm_homogeneity_d1",
+  "glcm_homogeneity_d3",
+  "glcm_energy_d1",
+  "glcm_energy_d3",
+  "glcm_correlation_d1",
+  "glcm_correlation_d3",
+  "lbp8_00",
+  "lbp8_01",
+  "lbp8_02",
+  "lbp8_03",
+  "lbp8_04",
+  "lbp8_05",
+  "lbp8_06",
+  "lbp8_07",
+  "lbp8_08",
+  "lbp8_09",
+  "lbp16_00",
+  "lbp16_01",
+  "lbp16_02",
+  "lbp16_03",
+  "lbp16_04",
+  "lbp16_05",
+  "lbp16_06",
+  "lbp16_07",
+  "lbp16_08",
+  "lbp16_09",
+  "lbp16_10",
+  "lbp16_11",
+  "lbp16_12",
+  "lbp16_13",
+  "lbp16_14",
+  "lbp16_15",
+  "lbp16_16",
+  "lbp16_17"
+ ],
+ "work_size": 448,
+ "input_size": 224,
+ "q_alpha_010": 0.3144153213270643,
+ "alpha": 0.1,
+ "seed": 42,
+ "n_boot": 2000,
+ "n_perm": 999,
+ "ambang_mirip": 12,
+ "n_inferensi": 989,
+ "codes": {
+  "B0 Metadata": "B0",
+  "M1 Handcrafted": "M1",
+  "M2 DINOv2 global": "M2",
+  "M3 DINOv3 global": "M3",
+  "M4 DINOv3 global+local": "M4",
+  "M5 Fusion": "M5",
+  "M6 YOLO26 global": "M6"
+ },
+ "versions": {
+  "python": "3.9.25",
+  "sklearn": "1.6.1",
+  "torch": "2.8.0+cpu",
+  "timm": "1.0.30",
+  "ultralytics": "8.4.224",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3"
+ },
+ "summary": {
+  "n_awal": 1560,
+  "n_audit": 1429,
+  "n_salinan": 87,
+  "n_konflik": 44,
+  "n_grup": 1413,
+  "n_grup_multi": 16,
+  "n_grup_lintas": 0,
+  "split": {
+   "development": 997,
+   "calibration": 216,
+   "test": 216
+  },
+  "resolusi": {
+   "Bercak cokelat": {
+    "n_resolutions": 252,
+    "share_most_common": 0.072
+   },
+   "Daun sehat": {
+    "n_resolutions": 2,
+    "share_most_common": 0.627
+   },
+   "Hawar daun bakteri": {
+    "n_resolutions": 166,
+    "share_most_common": 0.29
+   },
+   "Tungro": {
+    "n_resolutions": 161,
+    "share_most_common": 0.487
+   }
+  },
+  "kw_nyata": 68,
+  "kw_efek": {
+   "large": 34,
+   "medium": 26,
+   "small": 8,
+   "negligible": 0
+  },
+  "kw_top": [
+   {
+    "feature": "hsv_H_mean",
+    "eps2": 0.423
+   },
+   {
+    "feature": "lab_b_std",
+    "eps2": 0.399
+   },
+   {
+    "feature": "glcm_dissimilarity_d3",
+    "eps2": 0.359
+   },
+   {
+    "feature": "prop_brown",
+    "eps2": 0.356
+   },
+   {
+    "feature": "glcm_homogeneity_d3",
+    "eps2": 0.353
+   }
+  ],
+  "permanova": {
+   "pseudo_F": 62.725071869730186,
+   "R2": 0.1603982193840308,
+   "p": 0.001,
+   "PERMDISP_F": 48.1611004098494,
+   "PERMDISP_p": 0.001,
+   "median_dispersion": {
+    "Hawar daun bakteri": 6.746986124387354,
+    "Bercak cokelat": 7.487892058446701,
+    "Daun sehat": 5.008592935033363,
+    "Tungro": 6.619062199341957
+   }
+  },
+  "pca_pc12": [
+   0.24000573384460738,
+   0.20452410344558267
+  ],
+  "nested_cv": {
+   "B0 Metadata": {
+    "macro_f1_mean": 0.5313,
+    "macro_f1_std": 0.0549,
+    "balanced_accuracy_mean": 0.5388,
+    "balanced_accuracy_std": 0.0521,
+    "accuracy_mean": 0.5353,
+    "accuracy_std": 0.0498
+   },
+   "M1 Handcrafted": {
+    "macro_f1_mean": 0.877,
+    "macro_f1_std": 0.0302,
+    "balanced_accuracy_mean": 0.8815,
+    "balanced_accuracy_std": 0.032,
+    "accuracy_mean": 0.8665,
+    "accuracy_std": 0.0306
+   },
+   "M2 DINOv2 global": {
+    "macro_f1_mean": 0.9263,
+    "macro_f1_std": 0.0064,
+    "balanced_accuracy_mean": 0.9279,
+    "balanced_accuracy_std": 0.0068,
+    "accuracy_mean": 0.9197,
+    "accuracy_std": 0.0067
+   },
+   "M3 DINOv3 global": {
+    "macro_f1_mean": 0.9193,
+    "macro_f1_std": 0.0125,
+    "balanced_accuracy_mean": 0.9191,
+    "balanced_accuracy_std": 0.0148,
+    "accuracy_mean": 0.9137,
+    "accuracy_std": 0.0141
+   },
+   "M4 DINOv3 global+local": {
+    "macro_f1_mean": 0.9277,
+    "macro_f1_std": 0.0092,
+    "balanced_accuracy_mean": 0.9285,
+    "balanced_accuracy_std": 0.0096,
+    "accuracy_mean": 0.9218,
+    "accuracy_std": 0.0103
+   },
+   "M5 Fusion": {
+    "macro_f1_mean": 0.9381,
+    "macro_f1_std": 0.0128,
+    "balanced_accuracy_mean": 0.9389,
+    "balanced_accuracy_std": 0.0162,
+    "accuracy_mean": 0.9328,
+    "accuracy_std": 0.0143
+   },
+   "M6 YOLO26 global": {
+    "macro_f1_mean": 0.9253,
+    "macro_f1_std": 0.0137,
+    "balanced_accuracy_mean": 0.9248,
+    "balanced_accuracy_std": 0.0149,
+    "accuracy_mean": 0.9207,
+    "accuracy_std": 0.0142
+   }
+  },
+  "terbaik": "M5 Fusion",
+  "test": {
+   "B0 Metadata": {
+    "macro_f1": 0.4413,
+    "balanced_accuracy": 0.4427,
+    "accuracy": 0.4537
+   },
+   "M1 Handcrafted": {
+    "macro_f1": 0.8582,
+    "balanced_accuracy": 0.8613,
+    "accuracy": 0.8426
+   },
+   "M2 DINOv2 global": {
+    "macro_f1": 0.9381,
+    "balanced_accuracy": 0.9406,
+    "accuracy": 0.9306
+   },
+   "M3 DINOv3 global": {
+    "macro_f1": 0.9361,
+    "balanced_accuracy": 0.932,
+    "accuracy": 0.9306
+   },
+   "M4 DINOv3 global+local": {
+    "macro_f1": 0.9382,
+    "balanced_accuracy": 0.9386,
+    "accuracy": 0.9306
+   },
+   "M5 Fusion": {
+    "macro_f1": 0.9377,
+    "balanced_accuracy": 0.9375,
+    "accuracy": 0.9306
+   },
+   "M6 YOLO26 global": {
+    "macro_f1": 0.8958,
+    "balanced_accuracy": 0.8979,
+    "accuracy": 0.8843
+   }
+  },
+  "kontras": [
+   {
+    "model_A": "M2 DINOv2 global",
+    "model_B": "M1 Handcrafted",
+    "macroF1_A": 0.9381,
+    "macroF1_B": 0.8582,
+    "diff": 0.0799,
+    "CI95_low": 0.032,
+    "CI95_high": 0.1313,
+    "only_A_correct": 27,
+    "only_B_correct": 8,
+    "p_mcnemar": 0.0019,
+    "p_holm": 0.0131,
+    "conclusion": "A better"
+   },
+   {
+    "model_A": "M3 DINOv3 global",
+    "model_B": "M1 Handcrafted",
+    "macroF1_A": 0.9361,
+    "macroF1_B": 0.8582,
+    "diff": 0.0779,
+    "CI95_low": 0.0294,
+    "CI95_high": 0.1277,
+    "only_A_correct": 27,
+    "only_B_correct": 8,
+    "p_mcnemar": 0.0019,
+    "p_holm": 0.0131,
+    "conclusion": "A better"
+   },
+   {
+    "model_A": "M3 DINOv3 global",
+    "model_B": "M2 DINOv2 global",
+    "macroF1_A": 0.9361,
+    "macroF1_B": 0.9381,
+    "diff": -0.002,
+    "CI95_low": -0.0365,
+    "CI95_high": 0.0333,
+    "only_A_correct": 9,
+    "only_B_correct": 9,
+    "p_mcnemar": 1.0,
+    "p_holm": 1.0,
+    "conclusion": "no clear difference"
+   },
+   {
+    "model_A": "M4 DINOv3 global+local",
+    "model_B": "M3 DINOv3 global",
+    "macroF1_A": 0.9382,
+    "macroF1_B": 0.9361,
+    "diff": 0.0021,
+    "CI95_low": -0.0259,
+    "CI95_high": 0.0313,
+    "only_A_correct": 6,
+    "only_B_correct": 6,
+    "p_mcnemar": 1.0,
+    "p_holm": 1.0,
+    "conclusion": "no clear difference"
+   },
+   {
+    "model_A": "M5 Fusion",
+    "model_B": "M4 DINOv3 global+local",
+    "macroF1_A": 0.9377,
+    "macroF1_B": 0.9382,
+    "diff": -0.0005,
+    "CI95_low": -0.0181,
+    "CI95_high": 0.016,
+    "only_A_correct": 2,
+    "only_B_correct": 2,
+    "p_mcnemar": 1.0,
+    "p_holm": 1.0,
+    "conclusion": "no clear difference"
+   },
+   {
+    "model_A": "M6 YOLO26 global",
+    "model_B": "M1 Handcrafted",
+    "macroF1_A": 0.8958,
+    "macroF1_B": 0.8582,
+    "diff": 0.0377,
+    "CI95_low": -0.0069,
+    "CI95_high": 0.0829,
+    "only_A_correct": 19,
+    "only_B_correct": 10,
+    "p_mcnemar": 0.136,
+    "p_holm": 0.5442,
+    "conclusion": "no clear difference"
+   },
+   {
+    "model_A": "M3 DINOv3 global",
+    "model_B": "M6 YOLO26 global",
+    "macroF1_A": 0.9361,
+    "macroF1_B": 0.8958,
+    "diff": 0.0402,
+    "CI95_low": 0.0033,
+    "CI95_high": 0.0795,
+    "only_A_correct": 15,
+    "only_B_correct": 5,
+    "p_mcnemar": 0.0414,
+    "p_holm": 0.2069,
+    "conclusion": "no clear difference"
+   }
+  ],
+  "robustness": [
+   {
+    "model": "M1 Handcrafted",
+    "condition": "Original",
+    "macro_f1": 0.8582,
+    "change": 0.0,
+    "CI95_low": NaN,
+    "CI95_high": NaN
+   },
+   {
+    "model": "M1 Handcrafted",
+    "condition": "Darker (x0.6)",
+    "macro_f1": 0.7942,
+    "change": -0.0639,
+    "CI95_low": -0.1114,
+    "CI95_high": -0.0172
+   },
+   {
+    "model": "M1 Handcrafted",
+    "condition": "Brighter (x1.4)",
+    "macro_f1": 0.7428,
+    "change": -0.1154,
+    "CI95_low": -0.1737,
+    "CI95_high": -0.0637
+   },
+   {
+    "model": "M1 Handcrafted",
+    "condition": "Blur (r=2)",
+    "macro_f1": 0.564,
+    "change": -0.2942,
+    "CI95_low": -0.3585,
+    "CI95_high": -0.2299
+   },
+   {
+    "model": "M5 Fusion",
+    "condition": "Original",
+    "macro_f1": 0.9377,
+    "change": 0.0,
+    "CI95_low": NaN,
+    "CI95_high": NaN
+   },
+   {
+    "model": "M5 Fusion",
+    "condition": "Darker (x0.6)",
+    "macro_f1": 0.8698,
+    "change": -0.068,
+    "CI95_low": -0.1085,
+    "CI95_high": -0.0299
+   },
+   {
+    "model": "M5 Fusion",
+    "condition": "Brighter (x1.4)",
+    "macro_f1": 0.9329,
+    "change": -0.0049,
+    "CI95_low": -0.0332,
+    "CI95_high": 0.024
+   },
+   {
+    "model": "M5 Fusion",
+    "condition": "Blur (r=2)",
+    "macro_f1": 0.8268,
+    "change": -0.111,
+    "CI95_low": -0.157,
+    "CI95_high": -0.0653
+   }
+  ],
+  "b0_cv": 0.5313254268986174,
+  "b0_test": 0.4413232554483104,
+  "conformal": [
+   {
+    "alpha": 0.05,
+    "target_coverage": 0.95,
+    "q": 0.5195,
+    "empirical_coverage": 0.9259,
+    "mean_set_size": 0.9907,
+    "singleton": 0.9907,
+    "empty": 0.0093
+   },
+   {
+    "alpha": 0.1,
+    "target_coverage": 0.9,
+    "q": 0.3144,
+    "empirical_coverage": 0.8657,
+    "mean_set_size": 0.8889,
+    "singleton": 0.8889,
+    "empty": 0.1111
+   },
+   {
+    "alpha": 0.2,
+    "target_coverage": 0.8,
+    "q": 0.1154,
+    "empirical_coverage": 0.713,
+    "mean_set_size": 0.7176,
+    "singleton": 0.7176,
+    "empty": 0.2824
+   }
+  ],
+  "conformal_per_kelas": {
+   "Hawar daun bakteri": {
+    "n_test": 55,
+    "coverage": 0.891,
+    "mean_set_size": 0.891
+   },
+   "Bercak cokelat": {
+    "n_test": 50,
+    "coverage": 0.8,
+    "mean_set_size": 0.8
+   },
+   "Daun sehat": {
+    "n_test": 39,
+    "coverage": 0.974,
+    "mean_set_size": 0.974
+   },
+   "Tungro": {
+    "n_test": 72,
+    "coverage": 0.833,
+    "mean_set_size": 0.903
+   }
+  },
+  "q": 0.3144153213270643
+ }
+}
